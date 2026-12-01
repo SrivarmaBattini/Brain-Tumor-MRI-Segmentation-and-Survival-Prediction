@@ -9,4 +9,5 @@ __pycache__/
 *.joblib
 *.nii
 *.nii.gz
-
+/FINAL_RESULTS.md
+/result.md
