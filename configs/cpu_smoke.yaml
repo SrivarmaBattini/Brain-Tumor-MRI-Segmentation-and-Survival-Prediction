@@ -1,0 +1,8 @@
+extends: default.yaml
+device: cpu
+channels: [4, 8, 16, 32]
+patch: 16
+pretrained: false
+mixed_precision: false
+output: outputs/corrected_smoke
+

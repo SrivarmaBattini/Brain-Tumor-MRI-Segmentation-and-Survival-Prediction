@@ -1,0 +1,15 @@
+{
+  "reason": "Remove the unused texture path. Original lock and result artifacts retained.",
+  "original": {
+    "workflow.py": "1faa55c8e8d2d9517b489189f7dc99c28ee76f2b30ed1a0db48aa0264bf7430e",
+    "data.py": "5e6793c7adfb3518191eb325358762b696460f2ebe1ea6e82f10a798804cb1f0",
+    "segmentation.py": "70638bf7026484382f7c0ff4f0e93fda2602e1f2243404dae45e21baed4ac76d",
+    "survival.py": "4554943fde7d3fab769ea3b28fd8f9131d4a4367d9c7e02bbcc7df9c43fcebde"
+  },
+  "cleaned": {
+    "workflow.py": "3298eac187d78eaab3658776065766f90dc402c3d17e1b7f1fab14da94d9c61f",
+    "data.py": "5e6793c7adfb3518191eb325358762b696460f2ebe1ea6e82f10a798804cb1f0",
+    "segmentation.py": "70638bf7026484382f7c0ff4f0e93fda2602e1f2243404dae45e21baed4ac76d",
+    "survival.py": "5b7d9a3e5e51b168f448476dac201889c2e03b3795bffb650b18fa2e6fc62410"
+  }
+}

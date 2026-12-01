@@ -1,0 +1,5 @@
+extends: default.yaml
+model: resnet2d
+batch_size: 2
+samples_per_patient: 16
+

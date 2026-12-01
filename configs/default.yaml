@@ -1,0 +1,24 @@
+dataset: data/MICCAI_BraTS_2019_Data_Training
+output: outputs/corrected
+seed: 42
+minimum_survival_test: 15
+device: cuda
+model: residual3d
+channels: [8, 16, 32, 64]
+patch: 64
+dropout: 0.15
+pretrained: true
+batch_size: 1
+epochs: 50
+patience: 15
+learning_rate: 0.0001
+weight_decay: 0.00001
+accumulate: 4
+mixed_precision: true
+samples_per_patient: 8
+dice_weight: 1.0
+ce_weight: 1.0
+augmentation: {flip: 0.5, degrees: 8, scale: 0.08, noise: 0.015, shift: 0.08, intensity_scale: 0.1}
+cache_gib: 110
+min_component_mm3: 0
+

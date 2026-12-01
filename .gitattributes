@@ -1,0 +1,5 @@
+# Frozen evaluation manifests verify these files byte for byte.
+src/data.py -text
+src/segmentation.py -text
+src/survival.py -text
+src/workflow.py -text
